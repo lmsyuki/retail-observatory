@@ -27,7 +27,7 @@ python -m streamlit run app.py
 
 1. 在自己的 GitHub 账号中新建仓库，例如 `retail-observatory`。
 2. 将本目录的文件上传到仓库根目录，保留 `app.py`、`analytics.py`、`requirements.txt` 和 `.streamlit/config.toml`。不要上传本地虚拟环境。
-3. 登录 https://share.streamlit.io/，选择创建应用并连接该 GitHub 仓库。
+3. 登录 [Streamlit Community Cloud](https://share.streamlit.io/)，选择创建应用并连接该 GitHub 仓库。
 4. Branch 选择代码所在分支，Main file path 填写 `app.py`，在高级设置中选择 Python 3.13。
 5. 部署完成后打开应用的 HTTPS 地址，确认图表能够加载，复制该地址提交作业。
 
